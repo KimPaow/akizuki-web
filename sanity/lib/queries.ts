@@ -5,6 +5,11 @@ export const tourismPageQuery = defineQuery(`*[
   && slug.current == $slug
 ][0]{
   ...,
+  image {
+    asset->{
+      ...
+    }
+  },
   "headings": content[style in ["h1", "h2", "h3", "h4", "h5", "h6"]],
   content[]{
     ...,
