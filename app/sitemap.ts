@@ -3,6 +3,7 @@ import { getBaseUrl } from "@/lib/seo";
 import { sanityFetch } from "@/sanity/live";
 import { experienceSlugsQuery, pageSlugsQuery } from "@/sanity/lib/queries";
 
+export const revalidate = 300;
 type SlugRecord = {
   slug?: string;
   _updatedAt?: string;
