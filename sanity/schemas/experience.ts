@@ -129,6 +129,52 @@ export const experience = defineType({
       },
     }),
     defineField({
+      title: "SNS",
+      name: "socials",
+      type: "array",
+      group: "information",
+      of: [
+        {
+          type: "object",
+          name: "socialLink",
+          title: "SNSリンク",
+          fields: [
+            defineField({
+              title: "プラットフォーム",
+              name: "platform",
+              type: "string",
+              options: {
+                list: [
+                  { title: "Instagram", value: "instagram" },
+                  { title: "Facebook", value: "facebook" },
+                  { title: "X", value: "x" },
+                  { title: "LINE", value: "line" },
+                  { title: "YouTube", value: "youtube" },
+                  { title: "TikTok", value: "tiktok" },
+                ],
+                layout: "dropdown",
+              },
+              validation: (Rule) => Rule.required(),
+            }),
+            defineField({
+              title: "URL",
+              name: "url",
+              type: "url",
+              validation: (Rule) => Rule.required(),
+            }),
+          ],
+          preview: {
+            select: { title: "platform", subtitle: "url" },
+          },
+        },
+      ],
+      options: {
+        canvasApp: {
+          purpose: "Official social media profiles for visitors.",
+        },
+      },
+    }),
+    defineField({
       title: "メールアドレス",
       name: "email",
       type: "email",
