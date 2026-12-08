@@ -9,6 +9,7 @@ import { experiencePageQuery } from "@/sanity/lib/queries";
 import { Experience } from "@/sanity/types";
 import { getDefaultOpenGraphImage, withEnglishSeoSuffix } from "@/lib/seo";
 
+export const revalidate = 300;
 const title = "観光案内 / Things to Do";
 const description =
   "秋月の観光スポット、体験、食事、買い物情報をカテゴリ別に紹介しています。Find top attractions, food, shopping, and local experiences in Akizuki, Fukuoka.";
