@@ -7,7 +7,12 @@ import { ALL_CATEGORIES, Category } from "@/lib/domain/category";
 import { sanityFetch } from "@/sanity/live";
 import { experiencePageQuery } from "@/sanity/lib/queries";
 import { Experience } from "@/sanity/types";
-import { getDefaultOpenGraphImage, withEnglishSeoSuffix } from "@/lib/seo";
+import {
+  getDefaultOpenGraphImage,
+  SITE_LOCALE,
+  SITE_NAME,
+  withEnglishSeoSuffix,
+} from "@/lib/seo";
 
 export const revalidate = 300;
 const title = "観光案内 / Things to Do";
@@ -21,6 +26,9 @@ export const metadata: Metadata = {
     canonical: "/tourism",
   },
   openGraph: {
+    type: "website",
+    locale: SITE_LOCALE,
+    siteName: SITE_NAME,
     title: `${title} | Akizuki, Fukuoka`,
     description: withEnglishSeoSuffix(description),
     url: "/tourism",

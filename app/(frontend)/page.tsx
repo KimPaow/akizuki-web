@@ -7,17 +7,22 @@ import { TourismSlideshow } from "@/components/sections/tourism_slideshow";
 import {
   DEFAULT_SEO_DESCRIPTION,
   getDefaultOpenGraphImage,
+  SITE_LOCALE,
+  SITE_NAME,
   withEnglishSeoSuffix,
 } from "@/lib/seo";
 
 export const revalidate = 300;
 export const metadata: Metadata = {
-  title: "ホーム / Home",
+  title: "秋月｜福岡県朝倉市の城下町 Akizuki, Fukuoka",
   description: withEnglishSeoSuffix(DEFAULT_SEO_DESCRIPTION),
   alternates: {
     canonical: "/",
   },
   openGraph: {
+    type: "website",
+    locale: SITE_LOCALE,
+    siteName: SITE_NAME,
     title: "秋月 Akizuki, Fukuoka",
     description: withEnglishSeoSuffix(DEFAULT_SEO_DESCRIPTION),
     url: "/",

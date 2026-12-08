@@ -7,6 +7,8 @@ import { UnderConstruction } from "@/components/ui/under-construction";
 import {
   DEFAULT_SEO_DESCRIPTION,
   getDefaultOpenGraphImage,
+  SITE_LOCALE,
+  SITE_NAME,
   withEnglishSeoSuffix,
 } from "@/lib/seo";
 
@@ -53,6 +55,8 @@ export async function generateMetadata({
     },
     openGraph: {
       type: "article",
+      locale: SITE_LOCALE,
+      siteName: SITE_NAME,
       title: `${title} | Akizuki, Fukuoka`,
       description,
       url: `/${slug}`,
