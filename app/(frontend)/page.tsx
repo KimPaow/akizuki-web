@@ -10,6 +10,7 @@ import {
   withEnglishSeoSuffix,
 } from "@/lib/seo";
 
+export const revalidate = 300;
 export const metadata: Metadata = {
   title: "ホーム / Home",
   description: withEnglishSeoSuffix(DEFAULT_SEO_DESCRIPTION),
