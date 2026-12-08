@@ -114,7 +114,7 @@ export function ListItem({ experience }: ListItemProps) {
                   </Text>
                 </div>
               )}
-              {experience.content && (
+              {experience.slug?.current && (
                 <div className="flex flex-col">
                   <Link
                     color="primary"
