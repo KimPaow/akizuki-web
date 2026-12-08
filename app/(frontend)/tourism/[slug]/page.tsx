@@ -9,6 +9,7 @@ import {
   withEnglishSeoSuffix,
 } from "@/lib/seo";
 
+export const revalidate = 300;
 type PageProps = {
   params: Promise<{ slug: string }>;
 };
